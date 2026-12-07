@@ -7,6 +7,7 @@ import home02 from '../assets/home_02.jpg';
 import home04 from '../assets/home_04.jpg';
 import omni_cs_pic from '../assets/omni_cs.jpg';
 import omni_orth_pic from '../assets/omni_orth.jpg';
+import omni_tb_pic from '../assets/omni_tb.jpg';
 
 /* 画像配列（枚数は例） */
 const images = [home01, home02, home04];
@@ -116,9 +117,27 @@ const Home: React.FC = () => {
               <img src={omni_cs_pic} alt="omni CS" loading="lazy" decoding="async" style={{ width: '100%', maxWidth: '320px', borderRadius: '8px' }} />
             </FeatureImage>
           </FlexFeature>
+          
+          <FlexFeature reverse>
+            <FeatureText>
+              <FeatureTitle>omni TB</FeatureTitle>
+              <FeatureSubtitle>特徴</FeatureSubtitle>
+              <ul>
+                <li>メイントラックボール: 44mm</li>
+                <li>サブトラックボール: 19mm</li>
+                <li>タッチディスプレイ: 有り</li>
+              </ul>
+              <p>人差し指/中指で操作するフィンガータイプのトラックボールマウスです。</p>
+            </FeatureText>
+            <FeatureImage>
+              <img src={omni_tb_pic} alt="omni tb" loading="lazy" decoding="async" style={{ width: '100%', maxWidth: '320px', borderRadius: '8px' }} />
+            </FeatureImage>
+          </FlexFeature>
+
+
 
           {/* omni orth: 左画像・右説明（flexで反転させるため、子要素の並びはCSと同じにする） */}
-          <FlexFeature reverse>
+          <FlexFeature>
             <FeatureText>
               <FeatureTitle>omni orth</FeatureTitle>
               <FeatureSubtitle>特徴</FeatureSubtitle>
@@ -136,7 +155,7 @@ const Home: React.FC = () => {
           </FlexFeature>
 
           {/* omni row: 左説明・右画像なし */}
-          <FlexFeature>
+          {/* <FlexFeature>
             <FeatureText>
               <FeatureTitle>omni row</FeatureTitle>
               <FeatureSubtitle>特徴</FeatureSubtitle>
@@ -148,7 +167,7 @@ const Home: React.FC = () => {
               <p>※開発中モデルです。詳細・写真は今後追加予定です。</p>
             </FeatureText>
             <FeatureImage />
-          </FlexFeature>
+          </FlexFeature> */}
         </FeaturesSection>
 
         <SmallNote>

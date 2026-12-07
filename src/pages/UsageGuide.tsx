@@ -360,11 +360,35 @@ const UsageGuideVer010000: React.FC = () => {
 
           <Section id="firmware-update">
             <Subtitle>ファームウェアの更新</Subtitle>
-            <ol>
-              <li>本体背面のUSB差し込み口隣にあるボタンをダブルクリックします。</li>
-              <li>エクスプローラが立ち上がるので、UF2ファイルをドラッグ&ドロップします。</li>
-            </ol>
-            <img src={`${import.meta.env.BASE_URL}img/build_10_01.jpg`} alt="Build 10 01" style={{ width: '500px' }} />
+            <p>
+              お使いの機種に対応したファームウェアを
+              <a href="https://github.com/mass-work/vial-qmk/tree/vial/keyboards/omni_kbd/build" target="_blank" rel="noreferrer">
+                <strong>こちら</strong>
+              </a>
+              よりダウンロードしてください。
+            </p>
+
+            <Subheading>1. ブートローダーモードへの移行</Subheading>
+
+            <p>
+              <strong>omni CS</strong>
+            </p>
+            <p>本体背面のUSB差し込み口隣にあるボタンを ダブルクリックします。</p>
+
+            <p>
+              <strong>omni TB</strong>
+            </p>
+            <p>
+              USBケーブルを抜いた状態で、初期キーマップで マウスボタン1・2・3が割り当てられている 3つのボタンを同時に押しながら、
+              USBケーブルを接続します。
+            </p>
+            <p>※キーマップを変更している場合も、 初期キーマップでのボタン位置を使用してください。</p>
+
+            <Subheading>2. ファームウェアの書き込み</Subheading>
+            <p>PC上に表示されたUSBドライブに、 ダウンロードしたUF2ファイルをドラッグ＆ドロップします。</p>
+            <p>書き込みが完了すると、本体が自動的に再起動します。</p>
+
+            <img src={`${import.meta.env.BASE_URL}img/build_10_01.jpg`} alt="ファームウェアの書き込み" style={{ width: '500px' }} />
           </Section>
 
           <Section id="support">
